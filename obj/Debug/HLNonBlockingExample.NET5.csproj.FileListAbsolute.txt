@@ -1,0 +1,29 @@
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\bin\Debug\HLNonBlockingExample.NET5.exe
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\bin\Debug\HLNonBlockingExample.NET5.deps.json
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\bin\Debug\HLNonBlockingExample.NET5.runtimeconfig.json
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\bin\Debug\HLNonBlockingExample.NET5.runtimeconfig.dev.json
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\bin\Debug\HLNonBlockingExample.NET5.dll
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\bin\Debug\ref\HLNonBlockingExample.NET5.dll
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\bin\Debug\HLNonBlockingExample.NET5.pdb
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\bin\Debug\MMMReaderDotNet50.dll
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET.DataToSend.resources
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET.FormBACKeyCorrection.resources
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET.MainForm.resources
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.csproj.GenerateResource.cache
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.AssemblyInfo.cs
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.csproj.CopyComplete
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.dll
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\ref\HLNonBlockingExample.NET5.dll
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.pdb
+C:\Users\User\Desktop\HLNonBlockingExample.NET5\obj\Debug\HLNonBlockingExample.NET5.genruntimeconfig.cache
+C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin\HLNonBlockingExample.NET5.exe
+C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin\HLNonBlockingExample.NET5.deps.json
+C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin\HLNonBlockingExample.NET5.runtimeconfig.json
+C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin\HLNonBlockingExample.NET5.runtimeconfig.dev.json
+C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin\HLNonBlockingExample.NET5.dll
+C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin\ref\HLNonBlockingExample.NET5.dll
+C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin\HLNonBlockingExample.NET5.pdb

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "2ab/LMc5MMP8hEZ+lGahIY2HyGy3QiRv5ZZE+RZWNAZTNSAh0u444SEfX9DWb3/wssYV2VyTWk+trk15xWfwsA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\User\\Desktop\\HLNonBlockingExample.NET5\\HLNonBlockingExample.NET5.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.netcore.platforms\\5.0.0\\microsoft.netcore.platforms.5.0.0.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.win32.systemevents\\5.0.0\\microsoft.win32.systemevents.5.0.0.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\system.drawing.common\\5.0.1\\system.drawing.common.5.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,2 @@
+dotnet build HLNonBlockingExample.NET5.csproj --output "C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin"
+dotnet "C:\Program Files\Thales\Thales Document Reader SDK x64\3.9.2.42\Bin\HLNonBlockingExample.NET5.dll"
